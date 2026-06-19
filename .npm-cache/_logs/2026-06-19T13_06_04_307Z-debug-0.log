@@ -1,0 +1,1472 @@
+0 verbose cli C:\Program Files\nodejs\node.exe C:\Program Files\nodejs\node_modules\npm\bin\npm-cli.js
+1 info using npm@10.9.3
+2 info using node@v22.18.0
+3 silly config load:file:C:\Program Files\nodejs\node_modules\npm\npmrc
+4 silly config load:file:C:\Users\utkar\Desktop\iqbal traders\.npmrc
+5 silly config load:file:C:\Users\utkar\.npmrc
+6 silly config load:file:C:\Users\utkar\AppData\Roaming\npm\etc\npmrc
+7 verbose title npm install
+8 verbose argv "--cache" ".\\.npm-cache" "install"
+9 verbose logfile logs-max:10 dir:C:\Users\utkar\Desktop\iqbal traders\.npm-cache\_logs\2026-06-19T13_06_04_307Z-
+10 verbose logfile C:\Users\utkar\Desktop\iqbal traders\.npm-cache\_logs\2026-06-19T13_06_04_307Z-debug-0.log
+11 silly logfile start cleaning logs, removing 1 files
+12 silly packumentCache heap:2197815296 maxSize:549453824 maxEntrySize:274726912
+13 silly logfile done cleaning log files
+14 silly idealTree buildDeps
+15 silly reify mark retired [
+15 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\@babel\\code-frame'
+15 silly reify ]
+16 silly reify mark retired [
+16 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\@babel\\compat-data'
+16 silly reify ]
+17 silly reify mark retired [
+17 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\@babel\\core'
+17 silly reify ]
+18 silly reify mark retired [
+18 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\@babel\\generator'
+18 silly reify ]
+19 silly reify mark retired [
+19 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\@babel\\helper-compilation-targets'
+19 silly reify ]
+20 silly reify mark retired [
+20 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\@babel\\helper-globals'
+20 silly reify ]
+21 silly reify mark retired [
+21 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\@babel\\helper-module-imports'
+21 silly reify ]
+22 silly reify mark retired [
+22 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\@babel\\helper-module-transforms'
+22 silly reify ]
+23 silly reify mark retired [
+23 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\@babel\\helper-string-parser'
+23 silly reify ]
+24 silly reify mark retired [
+24 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\@babel\\helper-validator-identifier'
+24 silly reify ]
+25 silly reify mark retired [
+25 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\@babel\\helper-validator-option'
+25 silly reify ]
+26 silly reify mark retired [
+26 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\@babel\\helpers'
+26 silly reify ]
+27 silly reify mark retired [
+27 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\@babel\\parser',
+27 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\.bin\\parser',
+27 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\.bin\\parser.cmd',
+27 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\.bin\\parser.ps1'
+27 silly reify ]
+28 silly reify mark retired [
+28 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\@babel\\template'
+28 silly reify ]
+29 silly reify mark retired [
+29 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\@babel\\traverse'
+29 silly reify ]
+30 silly reify mark retired [
+30 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\@babel\\types'
+30 silly reify ]
+31 silly reify mark retired [
+31 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\@next\\eslint-plugin-next'
+31 silly reify ]
+32 silly reify mark retired [
+32 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\@nodelib\\fs.scandir'
+32 silly reify ]
+33 silly reify mark retired [
+33 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\@nodelib\\fs.stat'
+33 silly reify ]
+34 silly reify mark retired [
+34 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\@nodelib\\fs.walk'
+34 silly reify ]
+35 silly reify mark retired [
+35 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\@nolyfill\\is-core-module'
+35 silly reify ]
+36 silly reify mark retired [
+36 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\@rtsao\\scc'
+36 silly reify ]
+37 silly reify mark retired [
+37 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\@types\\json5'
+37 silly reify ]
+38 silly reify mark retired [
+38 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\@unrs\\resolver-binding-win32-x64-msvc'
+38 silly reify ]
+39 silly reify mark retired [
+39 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\aria-query'
+39 silly reify ]
+40 silly reify mark retired [
+40 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\array-buffer-byte-length'
+40 silly reify ]
+41 silly reify mark retired [
+41 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\array-includes'
+41 silly reify ]
+42 silly reify mark retired [
+42 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\array.prototype.findlast'
+42 silly reify ]
+43 silly reify mark retired [
+43 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\array.prototype.findlastindex'
+43 silly reify ]
+44 silly reify mark retired [
+44 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\array.prototype.flat'
+44 silly reify ]
+45 silly reify mark retired [
+45 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\array.prototype.flatmap'
+45 silly reify ]
+46 silly reify mark retired [
+46 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\array.prototype.tosorted'
+46 silly reify ]
+47 silly reify mark retired [
+47 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\arraybuffer.prototype.slice'
+47 silly reify ]
+48 silly reify mark retired [
+48 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\ast-types-flow'
+48 silly reify ]
+49 silly reify mark retired [
+49 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\async-function'
+49 silly reify ]
+50 silly reify mark retired [
+50 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\available-typed-arrays'
+50 silly reify ]
+51 silly reify mark retired [ 'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\axe-core' ]
+52 silly reify mark retired [
+52 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\axobject-query'
+52 silly reify ]
+53 silly reify mark retired [ 'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\braces' ]
+54 silly reify mark retired [
+54 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\browserslist',
+54 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\.bin\\browserslist',
+54 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\.bin\\browserslist.cmd',
+54 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\.bin\\browserslist.ps1'
+54 silly reify ]
+55 silly reify mark retired [ 'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\call-bind' ]
+56 silly reify mark retired [
+56 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\call-bind-apply-helpers'
+56 silly reify ]
+57 silly reify mark retired [
+57 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\call-bound'
+57 silly reify ]
+58 silly reify mark retired [
+58 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\concat-map'
+58 silly reify ]
+59 silly reify mark retired [
+59 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\convert-source-map'
+59 silly reify ]
+60 silly reify mark retired [
+60 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\damerau-levenshtein'
+60 silly reify ]
+61 silly reify mark retired [
+61 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\data-view-buffer'
+61 silly reify ]
+62 silly reify mark retired [
+62 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\data-view-byte-length'
+62 silly reify ]
+63 silly reify mark retired [
+63 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\data-view-byte-offset'
+63 silly reify ]
+64 silly reify mark retired [
+64 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\define-data-property'
+64 silly reify ]
+65 silly reify mark retired [
+65 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\define-properties'
+65 silly reify ]
+66 silly reify mark retired [ 'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\doctrine' ]
+67 silly reify mark retired [
+67 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\dunder-proto'
+67 silly reify ]
+68 silly reify mark retired [
+68 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\electron-to-chromium'
+68 silly reify ]
+69 silly reify mark retired [
+69 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\emoji-regex'
+69 silly reify ]
+70 silly reify mark retired [
+70 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\es-abstract'
+70 silly reify ]
+71 silly reify mark retired [
+71 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\es-abstract-get'
+71 silly reify ]
+72 silly reify mark retired [
+72 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\es-define-property'
+72 silly reify ]
+73 silly reify mark retired [ 'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\es-errors' ]
+74 silly reify mark retired [
+74 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\es-iterator-helpers'
+74 silly reify ]
+75 silly reify mark retired [
+75 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\es-object-atoms'
+75 silly reify ]
+76 silly reify mark retired [
+76 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\es-set-tostringtag'
+76 silly reify ]
+77 silly reify mark retired [
+77 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\es-shim-unscopables'
+77 silly reify ]
+78 silly reify mark retired [
+78 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\es-to-primitive'
+78 silly reify ]
+79 silly reify mark retired [ 'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\escalade' ]
+80 silly reify mark retired [
+80 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\eslint-config-next'
+80 silly reify ]
+81 silly reify mark retired [
+81 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\eslint-import-resolver-node'
+81 silly reify ]
+82 silly reify mark retired [
+82 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\eslint-module-utils'
+82 silly reify ]
+83 silly reify mark retired [
+83 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\eslint-plugin-react-hooks'
+83 silly reify ]
+84 silly reify mark retired [ 'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\fast-glob' ]
+85 silly reify mark retired [ 'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\fastq' ]
+86 silly reify mark retired [
+86 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\fill-range'
+86 silly reify ]
+87 silly reify mark retired [ 'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\for-each' ]
+88 silly reify mark retired [
+88 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\function-bind'
+88 silly reify ]
+89 silly reify mark retired [
+89 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\function.prototype.name'
+89 silly reify ]
+90 silly reify mark retired [
+90 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\functions-have-names'
+90 silly reify ]
+91 silly reify mark retired [
+91 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\generator-function'
+91 silly reify ]
+92 silly reify mark retired [ 'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\gensync' ]
+93 silly reify mark retired [
+93 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\get-intrinsic'
+93 silly reify ]
+94 silly reify mark retired [ 'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\get-proto' ]
+95 silly reify mark retired [
+95 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\get-symbol-description'
+95 silly reify ]
+96 silly reify mark retired [
+96 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\get-tsconfig'
+96 silly reify ]
+97 silly reify mark retired [ 'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\globals' ]
+98 silly reify mark retired [
+98 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\globalthis'
+98 silly reify ]
+99 silly reify mark retired [ 'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\gopd' ]
+100 silly reify mark retired [
+100 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\has-bigints'
+100 silly reify ]
+101 silly reify mark retired [
+101 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\has-property-descriptors'
+101 silly reify ]
+102 silly reify mark retired [ 'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\has-proto' ]
+103 silly reify mark retired [
+103 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\has-symbols'
+103 silly reify ]
+104 silly reify mark retired [
+104 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\has-tostringtag'
+104 silly reify ]
+105 silly reify mark retired [ 'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\hasown' ]
+106 silly reify mark retired [
+106 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\hermes-estree'
+106 silly reify ]
+107 silly reify mark retired [
+107 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\hermes-parser'
+107 silly reify ]
+108 silly reify mark retired [
+108 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\internal-slot'
+108 silly reify ]
+109 silly reify mark retired [
+109 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\is-array-buffer'
+109 silly reify ]
+110 silly reify mark retired [
+110 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\is-async-function'
+110 silly reify ]
+111 silly reify mark retired [ 'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\is-bigint' ]
+112 silly reify mark retired [
+112 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\is-boolean-object'
+112 silly reify ]
+113 silly reify mark retired [
+113 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\is-bun-module'
+113 silly reify ]
+114 silly reify mark retired [
+114 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\is-callable'
+114 silly reify ]
+115 silly reify mark retired [
+115 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\is-core-module'
+115 silly reify ]
+116 silly reify mark retired [
+116 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\is-data-view'
+116 silly reify ]
+117 silly reify mark retired [
+117 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\is-date-object'
+117 silly reify ]
+118 silly reify mark retired [
+118 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\is-document.all'
+118 silly reify ]
+119 silly reify mark retired [
+119 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\is-finalizationregistry'
+119 silly reify ]
+120 silly reify mark retired [
+120 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\is-generator-function'
+120 silly reify ]
+121 silly reify mark retired [ 'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\is-map' ]
+122 silly reify mark retired [
+122 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\is-negative-zero'
+122 silly reify ]
+123 silly reify mark retired [ 'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\is-number' ]
+124 silly reify mark retired [
+124 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\is-number-object'
+124 silly reify ]
+125 silly reify mark retired [ 'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\is-regex' ]
+126 silly reify mark retired [ 'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\is-set' ]
+127 silly reify mark retired [
+127 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\is-shared-array-buffer'
+127 silly reify ]
+128 silly reify mark retired [ 'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\is-string' ]
+129 silly reify mark retired [ 'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\is-symbol' ]
+130 silly reify mark retired [
+130 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\is-typed-array'
+130 silly reify ]
+131 silly reify mark retired [
+131 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\is-weakmap'
+131 silly reify ]
+132 silly reify mark retired [
+132 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\is-weakref'
+132 silly reify ]
+133 silly reify mark retired [
+133 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\is-weakset'
+133 silly reify ]
+134 silly reify mark retired [ 'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\isarray' ]
+135 silly reify mark retired [
+135 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\iterator.prototype'
+135 silly reify ]
+136 silly reify mark retired [ 'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\js-tokens' ]
+137 silly reify mark retired [
+137 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\jsesc',
+137 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\.bin\\jsesc',
+137 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\.bin\\jsesc.cmd',
+137 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\.bin\\jsesc.ps1'
+137 silly reify ]
+138 silly reify mark retired [
+138 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\json5',
+138 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\.bin\\json5',
+138 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\.bin\\json5.cmd',
+138 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\.bin\\json5.ps1'
+138 silly reify ]
+139 silly reify mark retired [
+139 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\jsx-ast-utils'
+139 silly reify ]
+140 silly reify mark retired [
+140 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\language-subtag-registry'
+140 silly reify ]
+141 silly reify mark retired [
+141 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\language-tags'
+141 silly reify ]
+142 silly reify mark retired [
+142 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\loose-envify',
+142 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\.bin\\loose-envify',
+142 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\.bin\\loose-envify.cmd',
+142 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\.bin\\loose-envify.ps1'
+142 silly reify ]
+143 silly reify mark retired [ 'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\lru-cache' ]
+144 silly reify mark retired [
+144 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\math-intrinsics'
+144 silly reify ]
+145 silly reify mark retired [ 'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\merge2' ]
+146 silly reify mark retired [
+146 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\micromatch'
+146 silly reify ]
+147 silly reify mark retired [ 'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\minimist' ]
+148 silly reify mark retired [
+148 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\napi-postinstall',
+148 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\.bin\\napi-postinstall',
+148 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\.bin\\napi-postinstall.cmd',
+148 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\.bin\\napi-postinstall.ps1'
+148 silly reify ]
+149 silly reify mark retired [
+149 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\node-exports-info'
+149 silly reify ]
+150 silly reify mark retired [
+150 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\node-releases'
+150 silly reify ]
+151 silly reify mark retired [
+151 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\object-assign'
+151 silly reify ]
+152 silly reify mark retired [
+152 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\object-inspect'
+152 silly reify ]
+153 silly reify mark retired [
+153 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\object-keys'
+153 silly reify ]
+154 silly reify mark retired [
+154 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\object.assign'
+154 silly reify ]
+155 silly reify mark retired [
+155 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\object.entries'
+155 silly reify ]
+156 silly reify mark retired [
+156 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\object.fromentries'
+156 silly reify ]
+157 silly reify mark retired [
+157 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\object.groupby'
+157 silly reify ]
+158 silly reify mark retired [
+158 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\object.values'
+158 silly reify ]
+159 silly reify mark retired [ 'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\own-keys' ]
+160 silly reify mark retired [
+160 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\path-parse'
+160 silly reify ]
+161 silly reify mark retired [ 'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\picomatch' ]
+162 silly reify mark retired [
+162 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\possible-typed-array-names'
+162 silly reify ]
+163 silly reify mark retired [
+163 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\prop-types'
+163 silly reify ]
+164 silly reify mark retired [
+164 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\queue-microtask'
+164 silly reify ]
+165 silly reify mark retired [ 'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\react-is' ]
+166 silly reify mark retired [
+166 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\reflect.getprototypeof'
+166 silly reify ]
+167 silly reify mark retired [
+167 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\regexp.prototype.flags'
+167 silly reify ]
+168 silly reify mark retired [
+168 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\resolve',
+168 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\.bin\\resolve',
+168 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\.bin\\resolve.cmd',
+168 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\.bin\\resolve.ps1'
+168 silly reify ]
+169 silly reify mark retired [
+169 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\resolve-pkg-maps'
+169 silly reify ]
+170 silly reify mark retired [ 'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\reusify' ]
+171 silly reify mark retired [
+171 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\run-parallel'
+171 silly reify ]
+172 silly reify mark retired [
+172 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\safe-array-concat'
+172 silly reify ]
+173 silly reify mark retired [
+173 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\safe-push-apply'
+173 silly reify ]
+174 silly reify mark retired [
+174 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\safe-regex-test'
+174 silly reify ]
+175 silly reify mark retired [
+175 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\semver',
+175 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\.bin\\semver',
+175 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\.bin\\semver.cmd',
+175 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\.bin\\semver.ps1'
+175 silly reify ]
+176 silly reify mark retired [
+176 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\set-function-length'
+176 silly reify ]
+177 silly reify mark retired [
+177 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\set-function-name'
+177 silly reify ]
+178 silly reify mark retired [ 'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\set-proto' ]
+179 silly reify mark retired [
+179 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\side-channel'
+179 silly reify ]
+180 silly reify mark retired [
+180 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\side-channel-list'
+180 silly reify ]
+181 silly reify mark retired [
+181 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\side-channel-map'
+181 silly reify ]
+182 silly reify mark retired [
+182 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\side-channel-weakmap'
+182 silly reify ]
+183 silly reify mark retired [
+183 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\stable-hash'
+183 silly reify ]
+184 silly reify mark retired [
+184 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\stop-iteration-iterator'
+184 silly reify ]
+185 silly reify mark retired [
+185 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\string.prototype.includes'
+185 silly reify ]
+186 silly reify mark retired [
+186 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\string.prototype.matchall'
+186 silly reify ]
+187 silly reify mark retired [
+187 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\string.prototype.repeat'
+187 silly reify ]
+188 silly reify mark retired [
+188 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\string.prototype.trim'
+188 silly reify ]
+189 silly reify mark retired [
+189 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\string.prototype.trimend'
+189 silly reify ]
+190 silly reify mark retired [
+190 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\string.prototype.trimstart'
+190 silly reify ]
+191 silly reify mark retired [ 'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\strip-bom' ]
+192 silly reify mark retired [
+192 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\supports-preserve-symlinks-flag'
+192 silly reify ]
+193 silly reify mark retired [
+193 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\to-regex-range'
+193 silly reify ]
+194 silly reify mark retired [
+194 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\tsconfig-paths'
+194 silly reify ]
+195 silly reify mark retired [
+195 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\typed-array-buffer'
+195 silly reify ]
+196 silly reify mark retired [
+196 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\typed-array-byte-length'
+196 silly reify ]
+197 silly reify mark retired [
+197 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\typed-array-byte-offset'
+197 silly reify ]
+198 silly reify mark retired [
+198 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\typed-array-length'
+198 silly reify ]
+199 silly reify mark retired [
+199 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\unbox-primitive'
+199 silly reify ]
+200 silly reify mark retired [
+200 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\unrs-resolver'
+200 silly reify ]
+201 silly reify mark retired [
+201 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\update-browserslist-db',
+201 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\.bin\\update-browserslist-db',
+201 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\.bin\\update-browserslist-db.cmd',
+201 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\.bin\\update-browserslist-db.ps1'
+201 silly reify ]
+202 silly reify mark retired [
+202 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\which-boxed-primitive'
+202 silly reify ]
+203 silly reify mark retired [
+203 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\which-builtin-type'
+203 silly reify ]
+204 silly reify mark retired [
+204 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\which-collection'
+204 silly reify ]
+205 silly reify mark retired [
+205 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\which-typed-array'
+205 silly reify ]
+206 silly reify mark retired [ 'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\yallist' ]
+207 silly reify mark retired [ 'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\zod' ]
+208 silly reify mark retired [
+208 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\zod-validation-error'
+208 silly reify ]
+209 silly reify moves {
+209 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\@babel\\code-frame': 'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\@babel\\.code-frame-YCKZakTR',
+209 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\@babel\\compat-data': 'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\@babel\\.compat-data-Vamxx45y',
+209 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\@babel\\core': 'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\@babel\\.core-NKXRB34c',
+209 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\@babel\\generator': 'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\@babel\\.generator-xP68OBFY',
+209 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\@babel\\helper-compilation-targets': 'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\@babel\\.helper-compilation-targets-icYsjCK6',
+209 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\@babel\\helper-globals': 'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\@babel\\.helper-globals-YuQ1uTyx',
+209 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\@babel\\helper-module-imports': 'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\@babel\\.helper-module-imports-zyusGatP',
+209 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\@babel\\helper-module-transforms': 'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\@babel\\.helper-module-transforms-dTPf86gF',
+209 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\@babel\\helper-string-parser': 'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\@babel\\.helper-string-parser-3H2WszMf',
+209 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\@babel\\helper-validator-identifier': 'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\@babel\\.helper-validator-identifier-hajEB3H1',
+209 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\@babel\\helper-validator-option': 'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\@babel\\.helper-validator-option-9lG2ucra',
+209 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\@babel\\helpers': 'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\@babel\\.helpers-12vsYpGz',
+209 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\@babel\\parser': 'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\@babel\\.parser-ba2rw3bB',
+209 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\.bin\\parser': 'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\.bin\\.parser-UcNmZNU5',
+209 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\.bin\\parser.cmd': 'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\.bin\\.parser.cmd-59roehDB',
+209 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\.bin\\parser.ps1': 'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\.bin\\.parser.ps1-3X7x0wMM',
+209 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\@babel\\template': 'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\@babel\\.template-vpLcKxs2',
+209 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\@babel\\traverse': 'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\@babel\\.traverse-sF8xdBa2',
+209 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\@babel\\types': 'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\@babel\\.types-366hXRKk',
+209 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\@next\\eslint-plugin-next': 'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\@next\\.eslint-plugin-next-7twgqq73',
+209 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\@nodelib\\fs.scandir': 'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\@nodelib\\.fs.scandir-g5epIQsN',
+209 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\@nodelib\\fs.stat': 'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\@nodelib\\.fs.stat-ud6UmInL',
+209 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\@nodelib\\fs.walk': 'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\@nodelib\\.fs.walk-hPEsbMx8',
+209 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\@nolyfill\\is-core-module': 'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\@nolyfill\\.is-core-module-2kAxstwz',
+209 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\@rtsao\\scc': 'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\@rtsao\\.scc-PdPDyNLy',
+209 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\@types\\json5': 'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\@types\\.json5-dApFujAt',
+209 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\@unrs\\resolver-binding-win32-x64-msvc': 'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\@unrs\\.resolver-binding-win32-x64-msvc-oYQa0q7D',
+209 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\aria-query': 'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\.aria-query-rmKTBPd7',
+209 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\array-buffer-byte-length': 'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\.array-buffer-byte-length-wroVZI6q',
+209 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\array-includes': 'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\.array-includes-AD3bQeZE',
+209 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\array.prototype.findlast': 'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\.array.prototype.findlast-JsjI2z79',
+209 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\array.prototype.findlastindex': 'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\.array.prototype.findlastindex-99nL7bIL',
+209 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\array.prototype.flat': 'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\.array.prototype.flat-pwUVLx6r',
+209 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\array.prototype.flatmap': 'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\.array.prototype.flatmap-DOkTVxoI',
+209 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\array.prototype.tosorted': 'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\.array.prototype.tosorted-2uE66io3',
+209 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\arraybuffer.prototype.slice': 'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\.arraybuffer.prototype.slice-lANMzBSK',
+209 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\ast-types-flow': 'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\.ast-types-flow-iC0yqXb7',
+209 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\async-function': 'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\.async-function-MU7NIlzH',
+209 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\available-typed-arrays': 'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\.available-typed-arrays-x8NDK9rI',
+209 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\axe-core': 'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\.axe-core-QBLxD1Er',
+209 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\axobject-query': 'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\.axobject-query-2iw0WXZm',
+209 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\braces': 'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\.braces-Vyl3feF3',
+209 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\browserslist': 'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\.browserslist-1uK0uq3K',
+209 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\.bin\\browserslist': 'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\.bin\\.browserslist-GNK0hpv8',
+209 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\.bin\\browserslist.cmd': 'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\.bin\\.browserslist.cmd-xwP8L8Ww',
+209 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\.bin\\browserslist.ps1': 'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\.bin\\.browserslist.ps1-69yZOJ4l',
+209 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\call-bind': 'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\.call-bind-JXIh52pk',
+209 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\call-bind-apply-helpers': 'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\.call-bind-apply-helpers-EokY0bq7',
+209 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\call-bound': 'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\.call-bound-uCdlDgZc',
+209 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\concat-map': 'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\.concat-map-BySlPQ4z',
+209 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\convert-source-map': 'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\.convert-source-map-EYWxtFEN',
+209 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\damerau-levenshtein': 'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\.damerau-levenshtein-mhLo7q3o',
+209 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\data-view-buffer': 'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\.data-view-buffer-VbmfW9Bm',
+209 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\data-view-byte-length': 'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\.data-view-byte-length-s4vdkJWR',
+209 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\data-view-byte-offset': 'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\.data-view-byte-offset-VX42Npre',
+209 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\define-data-property': 'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\.define-data-property-IhZG9k7o',
+209 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\define-properties': 'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\.define-properties-AlGnVMqw',
+209 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\doctrine': 'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\.doctrine-INR9cSQC',
+209 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\dunder-proto': 'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\.dunder-proto-83tH14KN',
+209 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\electron-to-chromium': 'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\.electron-to-chromium-NMbM9qdh',
+209 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\emoji-regex': 'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\.emoji-regex-duI2OB4Z',
+209 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\es-abstract': 'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\.es-abstract-CtO2ACjc',
+209 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\es-abstract-get': 'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\.es-abstract-get-fw8bEiyY',
+209 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\es-define-property': 'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\.es-define-property-LihoRlk9',
+209 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\es-errors': 'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\.es-errors-EMeEch7j',
+209 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\es-iterator-helpers': 'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\.es-iterator-helpers-vYKdsxQK',
+209 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\es-object-atoms': 'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\.es-object-atoms-XaErVBbF',
+209 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\es-set-tostringtag': 'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\.es-set-tostringtag-sa4P3m6H',
+209 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\es-shim-unscopables': 'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\.es-shim-unscopables-U0Jn4mhG',
+209 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\es-to-primitive': 'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\.es-to-primitive-vRtfykJe',
+209 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\escalade': 'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\.escalade-DCucUgXn',
+209 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\eslint-config-next': 'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\.eslint-config-next-tADtFCCj',
+209 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\eslint-import-resolver-node': 'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\.eslint-import-resolver-node-1HmoBXOH',
+209 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\eslint-module-utils': 'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\.eslint-module-utils-VISzQlVt',
+209 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\eslint-plugin-react-hooks': 'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\.eslint-plugin-react-hooks-djkpVS5M',
+209 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\fast-glob': 'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\.fast-glob-WZEv6n4m',
+209 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\fastq': 'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\.fastq-cP55JbZ5',
+209 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\fill-range': 'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\.fill-range-6z3R6r06',
+209 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\for-each': 'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\.for-each-WA4NBebK',
+209 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\function-bind': 'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\.function-bind-79H8nGXn',
+209 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\function.prototype.name': 'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\.function.prototype.name-bx8lSxb3',
+209 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\functions-have-names': 'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\.functions-have-names-Yzu0X4H2',
+209 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\generator-function': 'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\.generator-function-g6PTEZOB',
+209 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\gensync': 'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\.gensync-TQCNI9Ah',
+209 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\get-intrinsic': 'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\.get-intrinsic-6TtKBWaR',
+209 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\get-proto': 'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\.get-proto-FgHg5Cpu',
+209 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\get-symbol-description': 'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\.get-symbol-description-GFKEPHU6',
+209 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\get-tsconfig': 'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\.get-tsconfig-C1wCkPTs',
+209 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\globals': 'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\.globals-FYvmPYzZ',
+209 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\globalthis': 'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\.globalthis-1ZpJsPtd',
+209 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\gopd': 'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\.gopd-kJ6kybue',
+209 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\has-bigints': 'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\.has-bigints-HI2yQsMZ',
+209 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\has-property-descriptors': 'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\.has-property-descriptors-CKpUQghy',
+209 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\has-proto': 'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\.has-proto-2hYWOjcU',
+209 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\has-symbols': 'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\.has-symbols-hDvQYZUJ',
+209 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\has-tostringtag': 'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\.has-tostringtag-HsLjkXcp',
+209 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\hasown': 'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\.hasown-0UpgDKjQ',
+209 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\hermes-estree': 'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\.hermes-estree-5q5PHdeq',
+209 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\hermes-parser': 'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\.hermes-parser-ErduR1Fd',
+209 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\internal-slot': 'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\.internal-slot-24Y2s6qZ',
+209 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\is-array-buffer': 'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\.is-array-buffer-i52uSpmj',
+209 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\is-async-function': 'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\.is-async-function-habP7zSh',
+209 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\is-bigint': 'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\.is-bigint-LRyQe7J5',
+209 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\is-boolean-object': 'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\.is-boolean-object-NcT4m25v',
+209 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\is-bun-module': 'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\.is-bun-module-il9mdLRf',
+209 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\is-callable': 'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\.is-callable-90BzLS9m',
+209 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\is-core-module': 'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\.is-core-module-Ff9Yv0ZT',
+209 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\is-data-view': 'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\.is-data-view-8FlRKshF',
+209 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\is-date-object': 'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\.is-date-object-FoRkI9mG',
+209 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\is-document.all': 'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\.is-document.all-Zw4ZuKYf',
+209 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\is-finalizationregistry': 'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\.is-finalizationregistry-x0h0tW4J',
+209 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\is-generator-function': 'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\.is-generator-function-XxRYr84x',
+209 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\is-map': 'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\.is-map-t6MVEJsl',
+209 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\is-negative-zero': 'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\.is-negative-zero-zlNR8UkH',
+209 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\is-number': 'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\.is-number-SYKMyQ31',
+209 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\is-number-object': 'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\.is-number-object-9Co2ka6B',
+209 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\is-regex': 'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\.is-regex-onfUVyM0',
+209 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\is-set': 'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\.is-set-JxdZqqlu',
+209 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\is-shared-array-buffer': 'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\.is-shared-array-buffer-PldrSAAR',
+209 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\is-string': 'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\.is-string-fu9hQnrP',
+209 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\is-symbol': 'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\.is-symbol-UoWYcKL0',
+209 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\is-typed-array': 'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\.is-typed-array-3sPZ76jN',
+209 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\is-weakmap': 'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\.is-weakmap-jmI3JLOl',
+209 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\is-weakref': 'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\.is-weakref-S3AZqHAI',
+209 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\is-weakset': 'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\.is-weakset-bGqeHTgF',
+209 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\isarray': 'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\.isarray-0s5LOrdc',
+209 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\iterator.prototype': 'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\.iterator.prototype-Hcnz6qTR',
+209 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\js-tokens': 'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\.js-tokens-d6Q4McXY',
+209 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\jsesc': 'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\.jsesc-ADMqe9wO',
+209 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\.bin\\jsesc': 'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\.bin\\.jsesc-bOkX7OxP',
+209 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\.bin\\jsesc.cmd': 'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\.bin\\.jsesc.cmd-pd64Dqvw',
+209 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\.bin\\jsesc.ps1': 'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\.bin\\.jsesc.ps1-9TErtceF',
+209 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\json5': 'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\.json5-9oIXrOXB',
+209 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\.bin\\json5': 'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\.bin\\.json5-dym4Fn59',
+209 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\.bin\\json5.cmd': 'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\.bin\\.json5.cmd-34UTk7US',
+209 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\.bin\\json5.ps1': 'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\.bin\\.json5.ps1-48kE1V1C',
+209 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\jsx-ast-utils': 'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\.jsx-ast-utils-1sobDzTG',
+209 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\language-subtag-registry': 'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\.language-subtag-registry-O6P5tKez',
+209 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\language-tags': 'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\.language-tags-t56R87cx',
+209 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\loose-envify': 'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\.loose-envify-tUDiBlOx',
+209 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\.bin\\loose-envify': 'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\.bin\\.loose-envify-YXgJot1W',
+209 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\.bin\\loose-envify.cmd': 'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\.bin\\.loose-envify.cmd-xrvnrGB8',
+209 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\.bin\\loose-envify.ps1': 'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\.bin\\.loose-envify.ps1-hXKgtlMI',
+209 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\lru-cache': 'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\.lru-cache-aQPZEzey',
+209 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\math-intrinsics': 'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\.math-intrinsics-LxMaJIk8',
+209 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\merge2': 'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\.merge2-dAWiyQT5',
+209 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\micromatch': 'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\.micromatch-Y3mbXaVM',
+209 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\minimist': 'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\.minimist-89nF4wk5',
+209 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\napi-postinstall': 'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\.napi-postinstall-Nc7YQXIX',
+209 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\.bin\\napi-postinstall': 'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\.bin\\.napi-postinstall-Gfyi0kBD',
+209 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\.bin\\napi-postinstall.cmd': 'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\.bin\\.napi-postinstall.cmd-xNTi4TD1',
+209 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\.bin\\napi-postinstall.ps1': 'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\.bin\\.napi-postinstall.ps1-kp4XNhT1',
+209 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\node-exports-info': 'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\.node-exports-info-UCpoHVvY',
+209 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\node-releases': 'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\.node-releases-Wqr8afqQ',
+209 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\object-assign': 'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\.object-assign-zLfH4E2m',
+209 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\object-inspect': 'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\.object-inspect-RnPcwzWs',
+209 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\object-keys': 'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\.object-keys-R7NrP2lP',
+209 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\object.assign': 'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\.object.assign-trCyxjky',
+209 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\object.entries': 'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\.object.entries-P5IjYBoj',
+209 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\object.fromentries': 'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\.object.fromentries-PGuzNhay',
+209 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\object.groupby': 'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\.object.groupby-U5FkO8xu',
+209 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\object.values': 'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\.object.values-H36U7Ex6',
+209 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\own-keys': 'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\.own-keys-hgvbS8fc',
+209 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\path-parse': 'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\.path-parse-5AeIpdJU',
+209 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\picomatch': 'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\.picomatch-CEaX6NYs',
+209 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\possible-typed-array-names': 'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\.possible-typed-array-names-kyZJ2cBu',
+209 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\prop-types': 'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\.prop-types-fcYJNIj4',
+209 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\queue-microtask': 'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\.queue-microtask-0VarRYNR',
+209 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\react-is': 'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\.react-is-Um3ae7H1',
+209 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\reflect.getprototypeof': 'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\.reflect.getprototypeof-kpWXOmxa',
+209 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\regexp.prototype.flags': 'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\.regexp.prototype.flags-Q4Ex0lDB',
+209 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\resolve': 'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\.resolve-qVyNhsED',
+209 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\.bin\\resolve': 'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\.bin\\.resolve-Wlve8EBl',
+209 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\.bin\\resolve.cmd': 'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\.bin\\.resolve.cmd-nUniRDZR',
+209 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\.bin\\resolve.ps1': 'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\.bin\\.resolve.ps1-W25U9VAL',
+209 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\resolve-pkg-maps': 'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\.resolve-pkg-maps-KLm3boG9',
+209 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\reusify': 'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\.reusify-S5pLaDZO',
+209 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\run-parallel': 'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\.run-parallel-nB69QIhV',
+209 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\safe-array-concat': 'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\.safe-array-concat-2Tembd82',
+209 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\safe-push-apply': 'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\.safe-push-apply-mQujfZ4w',
+209 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\safe-regex-test': 'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\.safe-regex-test-ykpLpxcp',
+209 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\semver': 'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\.semver-v8HxVAIX',
+209 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\.bin\\semver': 'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\.bin\\.semver-YfxI0M7y',
+209 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\.bin\\semver.cmd': 'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\.bin\\.semver.cmd-GgQPIto2',
+209 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\.bin\\semver.ps1': 'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\.bin\\.semver.ps1-gASQrJqj',
+209 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\set-function-length': 'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\.set-function-length-iw3fGz4n',
+209 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\set-function-name': 'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\.set-function-name-wn3Cqn3n',
+209 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\set-proto': 'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\.set-proto-sePyHoNq',
+209 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\side-channel': 'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\.side-channel-4jAKimhU',
+209 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\side-channel-list': 'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\.side-channel-list-iJ2s1YUQ',
+209 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\side-channel-map': 'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\.side-channel-map-eLq2knpX',
+209 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\side-channel-weakmap': 'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\.side-channel-weakmap-H0aOgTf5',
+209 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\stable-hash': 'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\.stable-hash-d7dqcwat',
+209 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\stop-iteration-iterator': 'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\.stop-iteration-iterator-Zj4QRFV9',
+209 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\string.prototype.includes': 'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\.string.prototype.includes-ddqQsPHN',
+209 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\string.prototype.matchall': 'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\.string.prototype.matchall-ffal7x71',
+209 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\string.prototype.repeat': 'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\.string.prototype.repeat-YcZ5Qz7E',
+209 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\string.prototype.trim': 'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\.string.prototype.trim-BwRJX5Rh',
+209 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\string.prototype.trimend': 'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\.string.prototype.trimend-WuGhhGkY',
+209 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\string.prototype.trimstart': 'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\.string.prototype.trimstart-bfQbG4hR',
+209 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\strip-bom': 'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\.strip-bom-L2CfvJhC',
+209 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\supports-preserve-symlinks-flag': 'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\.supports-preserve-symlinks-flag-45RPTXRf',
+209 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\to-regex-range': 'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\.to-regex-range-gIUxeeeW',
+209 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\tsconfig-paths': 'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\.tsconfig-paths-6yCBgeCq',
+209 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\typed-array-buffer': 'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\.typed-array-buffer-ESPLVT0U',
+209 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\typed-array-byte-length': 'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\.typed-array-byte-length-Yzs5xBBo',
+209 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\typed-array-byte-offset': 'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\.typed-array-byte-offset-I6mGcwAR',
+209 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\typed-array-length': 'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\.typed-array-length-roGYoGSm',
+209 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\unbox-primitive': 'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\.unbox-primitive-GJqeM4Dd',
+209 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\unrs-resolver': 'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\.unrs-resolver-IN9M0URR',
+209 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\update-browserslist-db': 'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\.update-browserslist-db-RmHxUyYe',
+209 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\.bin\\update-browserslist-db': 'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\.bin\\.update-browserslist-db-jKjmeUNB',
+209 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\.bin\\update-browserslist-db.cmd': 'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\.bin\\.update-browserslist-db.cmd-rNVlvZ3A',
+209 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\.bin\\update-browserslist-db.ps1': 'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\.bin\\.update-browserslist-db.ps1-L1FhnTlH',
+209 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\which-boxed-primitive': 'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\.which-boxed-primitive-5pDpSmv5',
+209 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\which-builtin-type': 'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\.which-builtin-type-WUYIocUP',
+209 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\which-collection': 'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\.which-collection-k2EaiiXv',
+209 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\which-typed-array': 'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\.which-typed-array-aM3PV17q',
+209 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\yallist': 'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\.yallist-2SuS4fg0',
+209 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\zod': 'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\.zod-jf2D9MWx',
+209 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\zod-validation-error': 'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\.zod-validation-error-jiVgFpXy'
+209 silly reify }
+210 verbose reify failed optional dependency C:\Users\utkar\Desktop\iqbal traders\node_modules\@tailwindcss\oxide-wasm32-wasi
+211 silly reify mark deleted [
+211 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\@tailwindcss\\oxide-wasm32-wasi'
+211 silly reify ]
+212 verbose reify failed optional dependency C:\Users\utkar\Desktop\iqbal traders\node_modules\@emnapi\core
+213 silly reify mark deleted [
+213 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\@emnapi\\core'
+213 silly reify ]
+214 verbose reify failed optional dependency C:\Users\utkar\Desktop\iqbal traders\node_modules\@emnapi\wasi-threads
+215 silly reify mark deleted [
+215 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\@emnapi\\wasi-threads'
+215 silly reify ]
+216 verbose reify failed optional dependency C:\Users\utkar\Desktop\iqbal traders\node_modules\@napi-rs\wasm-runtime
+217 silly reify mark deleted [
+217 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\@napi-rs\\wasm-runtime'
+217 silly reify ]
+218 verbose reify failed optional dependency C:\Users\utkar\Desktop\iqbal traders\node_modules\@tybys\wasm-util
+219 silly reify mark deleted [
+219 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\@tybys\\wasm-util'
+219 silly reify ]
+220 silly audit bulk request {
+220 silly audit   '@alloc/quick-lru': [ '5.2.0' ],
+220 silly audit   '@emnapi/core': [ '1.10.0' ],
+220 silly audit   '@emnapi/runtime': [ '1.11.1' ],
+220 silly audit   '@emnapi/wasi-threads': [ '1.2.1' ],
+220 silly audit   '@eslint-community/eslint-utils': [ '4.9.1' ],
+220 silly audit   'eslint-visitor-keys': [ '3.4.3', '5.0.1' ],
+220 silly audit   '@eslint-community/regexpp': [ '4.12.2' ],
+220 silly audit   '@eslint/config-array': [ '0.23.5' ],
+220 silly audit   '@eslint/config-helpers': [ '0.6.0' ],
+220 silly audit   '@eslint/core': [ '1.2.1' ],
+220 silly audit   '@eslint/js': [ '10.0.1' ],
+220 silly audit   '@eslint/object-schema': [ '3.0.5' ],
+220 silly audit   '@eslint/plugin-kit': [ '0.7.2' ],
+220 silly audit   '@humanfs/core': [ '0.19.2' ],
+220 silly audit   '@humanfs/node': [ '0.16.8' ],
+220 silly audit   '@humanfs/types': [ '0.15.0' ],
+220 silly audit   '@humanwhocodes/module-importer': [ '1.0.1' ],
+220 silly audit   '@humanwhocodes/retry': [ '0.4.3' ],
+220 silly audit   '@img/colour': [ '1.1.0' ],
+220 silly audit   '@img/sharp-darwin-arm64': [ '0.34.5' ],
+220 silly audit   '@img/sharp-darwin-x64': [ '0.34.5' ],
+220 silly audit   '@img/sharp-libvips-darwin-arm64': [ '1.2.4' ],
+220 silly audit   '@img/sharp-libvips-darwin-x64': [ '1.2.4' ],
+220 silly audit   '@img/sharp-libvips-linux-arm': [ '1.2.4' ],
+220 silly audit   '@img/sharp-libvips-linux-arm64': [ '1.2.4' ],
+220 silly audit   '@img/sharp-libvips-linux-ppc64': [ '1.2.4' ],
+220 silly audit   '@img/sharp-libvips-linux-riscv64': [ '1.2.4' ],
+220 silly audit   '@img/sharp-libvips-linux-s390x': [ '1.2.4' ],
+220 silly audit   '@img/sharp-libvips-linux-x64': [ '1.2.4' ],
+220 silly audit   '@img/sharp-libvips-linuxmusl-arm64': [ '1.2.4' ],
+220 silly audit   '@img/sharp-libvips-linuxmusl-x64': [ '1.2.4' ],
+220 silly audit   '@img/sharp-linux-arm': [ '0.34.5' ],
+220 silly audit   '@img/sharp-linux-arm64': [ '0.34.5' ],
+220 silly audit   '@img/sharp-linux-ppc64': [ '0.34.5' ],
+220 silly audit   '@img/sharp-linux-riscv64': [ '0.34.5' ],
+220 silly audit   '@img/sharp-linux-s390x': [ '0.34.5' ],
+220 silly audit   '@img/sharp-linux-x64': [ '0.34.5' ],
+220 silly audit   '@img/sharp-linuxmusl-arm64': [ '0.34.5' ],
+220 silly audit   '@img/sharp-linuxmusl-x64': [ '0.34.5' ],
+220 silly audit   '@img/sharp-wasm32': [ '0.34.5' ],
+220 silly audit   '@img/sharp-win32-arm64': [ '0.34.5' ],
+220 silly audit   '@img/sharp-win32-ia32': [ '0.34.5' ],
+220 silly audit   '@img/sharp-win32-x64': [ '0.34.5' ],
+220 silly audit   '@jridgewell/gen-mapping': [ '0.3.13' ],
+220 silly audit   '@jridgewell/remapping': [ '2.3.5' ],
+220 silly audit   '@jridgewell/resolve-uri': [ '3.1.2' ],
+220 silly audit   '@jridgewell/sourcemap-codec': [ '1.5.5' ],
+220 silly audit   '@jridgewell/trace-mapping': [ '0.3.31' ],
+220 silly audit   '@napi-rs/wasm-runtime': [ '1.1.5' ],
+220 silly audit   '@next/env': [ '16.2.9' ],
+220 silly audit   '@next/swc-darwin-arm64': [ '16.2.9' ],
+220 silly audit   '@next/swc-darwin-x64': [ '16.2.9' ],
+220 silly audit   '@next/swc-linux-arm64-gnu': [ '16.2.9' ],
+220 silly audit   '@next/swc-linux-arm64-musl': [ '16.2.9' ],
+220 silly audit   '@next/swc-linux-x64-gnu': [ '16.2.9' ],
+220 silly audit   '@next/swc-linux-x64-musl': [ '16.2.9' ],
+220 silly audit   '@next/swc-win32-arm64-msvc': [ '16.2.9' ],
+220 silly audit   '@next/swc-win32-x64-msvc': [ '16.2.9' ],
+220 silly audit   '@swc/helpers': [ '0.5.15' ],
+220 silly audit   '@tailwindcss/node': [ '4.3.1' ],
+220 silly audit   '@tailwindcss/oxide': [ '4.3.1' ],
+220 silly audit   '@tailwindcss/oxide-android-arm64': [ '4.3.1' ],
+220 silly audit   '@tailwindcss/oxide-darwin-arm64': [ '4.3.1' ],
+220 silly audit   '@tailwindcss/oxide-darwin-x64': [ '4.3.1' ],
+220 silly audit   '@tailwindcss/oxide-freebsd-x64': [ '4.3.1' ],
+220 silly audit   '@tailwindcss/oxide-linux-arm-gnueabihf': [ '4.3.1' ],
+220 silly audit   '@tailwindcss/oxide-linux-arm64-gnu': [ '4.3.1' ],
+220 silly audit   '@tailwindcss/oxide-linux-arm64-musl': [ '4.3.1' ],
+220 silly audit   '@tailwindcss/oxide-linux-x64-gnu': [ '4.3.1' ],
+220 silly audit   '@tailwindcss/oxide-linux-x64-musl': [ '4.3.1' ],
+220 silly audit   '@tailwindcss/oxide-win32-arm64-msvc': [ '4.3.1' ],
+220 silly audit   '@tailwindcss/oxide-win32-x64-msvc': [ '4.3.1' ],
+220 silly audit   '@tailwindcss/postcss': [ '4.3.1' ],
+220 silly audit   '@tybys/wasm-util': [ '0.10.2' ],
+220 silly audit   '@types/esrecurse': [ '4.3.1' ],
+220 silly audit   '@types/estree': [ '1.0.9' ],
+220 silly audit   '@types/json-schema': [ '7.0.15' ],
+220 silly audit   '@types/node': [ '24.13.2' ],
+220 silly audit   '@types/react': [ '19.2.17' ],
+220 silly audit   '@types/react-dom': [ '19.2.3' ],
+220 silly audit   '@typescript-eslint/eslint-plugin': [ '8.61.1' ],
+220 silly audit   ignore: [ '7.0.5', '5.3.2' ],
+220 silly audit   '@typescript-eslint/parser': [ '8.61.1' ],
+220 silly audit   '@typescript-eslint/project-service': [ '8.61.1' ],
+220 silly audit   '@typescript-eslint/scope-manager': [ '8.61.1' ],
+220 silly audit   '@typescript-eslint/tsconfig-utils': [ '8.61.1' ],
+220 silly audit   '@typescript-eslint/type-utils': [ '8.61.1' ],
+220 silly audit   '@typescript-eslint/types': [ '8.61.1' ],
+220 silly audit   '@typescript-eslint/typescript-estree': [ '8.61.1' ],
+220 silly audit   semver: [ '7.8.4' ],
+220 silly audit   '@typescript-eslint/utils': [ '8.61.1' ],
+220 silly audit   '@typescript-eslint/visitor-keys': [ '8.61.1' ],
+220 silly audit   acorn: [ '8.17.0' ],
+220 silly audit   'acorn-jsx': [ '5.3.2' ],
+220 silly audit   ajv: [ '6.15.0' ],
+220 silly audit   'balanced-match': [ '4.0.4' ],
+220 silly audit   'baseline-browser-mapping': [ '2.10.38' ],
+220 silly audit   'brace-expansion': [ '5.0.6' ],
+220 silly audit   'caniuse-lite': [ '1.0.30001799' ],
+220 silly audit   'client-only': [ '0.0.1' ],
+220 silly audit   'cross-spawn': [ '7.0.6' ],
+220 silly audit   csstype: [ '3.2.3' ],
+220 silly audit   debug: [ '4.4.3' ],
+220 silly audit   'deep-is': [ '0.1.4' ],
+220 silly audit   'detect-libc': [ '2.1.2' ],
+220 silly audit   'enhanced-resolve': [ '5.21.6' ],
+220 silly audit   'escape-string-regexp': [ '4.0.0' ],
+220 silly audit   eslint: [ '10.5.0' ],
+220 silly audit   minimatch: [ '10.2.5' ],
+220 silly audit   'eslint-scope': [ '9.1.2' ],
+220 silly audit   espree: [ '11.2.0' ],
+220 silly audit   esquery: [ '1.7.0' ],
+220 silly audit   esrecurse: [ '4.3.0' ],
+220 silly audit   estraverse: [ '5.3.0' ],
+220 silly audit   esutils: [ '2.0.3' ],
+220 silly audit   'fast-deep-equal': [ '3.1.3' ],
+220 silly audit   'glob-parent': [ '6.0.2' ],
+220 silly audit   'fast-json-stable-stringify': [ '2.1.0' ],
+220 silly audit   'fast-levenshtein': [ '2.0.6' ],
+220 silly audit   'file-entry-cache': [ '8.0.0' ],
+220 silly audit   'find-up': [ '5.0.0' ],
+220 silly audit   'flat-cache': [ '4.0.1' ],
+220 silly audit   flatted: [ '3.4.2' ],
+220 silly audit   'framer-motion': [ '12.40.0' ],
+220 silly audit   'graceful-fs': [ '4.2.11' ],
+220 silly audit   imurmurhash: [ '0.1.4' ],
+220 silly audit   'is-extglob': [ '2.1.1' ],
+220 silly audit   'is-glob': [ '4.0.3' ],
+220 silly audit   isexe: [ '2.0.0' ],
+220 silly audit   jiti: [ '2.7.0' ],
+220 silly audit   'json-buffer': [ '3.0.1' ],
+220 silly audit   'json-schema-traverse': [ '0.4.1' ],
+220 silly audit   'json-stable-stringify-without-jsonify': [ '1.0.1' ],
+220 silly audit   keyv: [ '4.5.4' ],
+220 silly audit   levn: [ '0.4.1' ],
+220 silly audit   lightningcss: [ '1.32.0' ],
+220 silly audit   'lightningcss-android-arm64': [ '1.32.0' ],
+220 silly audit   'lightningcss-darwin-arm64': [ '1.32.0' ],
+220 silly audit   'lightningcss-darwin-x64': [ '1.32.0' ],
+220 silly audit   'lightningcss-freebsd-x64': [ '1.32.0' ],
+220 silly audit   'lightningcss-linux-arm-gnueabihf': [ '1.32.0' ],
+220 silly audit   'lightningcss-linux-arm64-gnu': [ '1.32.0' ],
+220 silly audit   'lightningcss-linux-arm64-musl': [ '1.32.0' ],
+220 silly audit   'lightningcss-linux-x64-gnu': [ '1.32.0' ],
+220 silly audit   'lightningcss-linux-x64-musl': [ '1.32.0' ],
+220 silly audit   'lightningcss-win32-arm64-msvc': [ '1.32.0' ],
+220 silly audit   'lightningcss-win32-x64-msvc': [ '1.32.0' ],
+220 silly audit   'locate-path': [ '6.0.0' ],
+220 silly audit   'lucide-react': [ '1.21.0' ],
+220 silly audit   'magic-string': [ '0.30.21' ],
+220 silly audit   'motion-dom': [ '12.40.0' ],
+220 silly audit   'motion-utils': [ '12.39.0' ],
+220 silly audit   ms: [ '2.1.3' ],
+220 silly audit   nanoid: [ '3.3.13' ],
+220 silly audit   'natural-compare': [ '1.4.0' ],
+220 silly audit   next: [ '16.2.9' ],
+220 silly audit   postcss: [ '8.4.31', '8.5.15' ],
+220 silly audit   optionator: [ '0.9.4' ],
+220 silly audit   'p-limit': [ '3.1.0' ],
+220 silly audit   'p-locate': [ '5.0.0' ],
+220 silly audit   'path-exists': [ '4.0.0' ],
+220 silly audit   'path-key': [ '3.1.1' ],
+220 silly audit   picocolors: [ '1.1.1' ],
+220 silly audit   picomatch: [ '4.0.4' ],
+220 silly audit   'prelude-ls': [ '1.2.1' ],
+220 silly audit   punycode: [ '2.3.1' ],
+220 silly audit   react: [ '19.2.7' ],
+220 silly audit   'react-dom': [ '19.2.7' ],
+220 silly audit   scheduler: [ '0.27.0' ],
+220 silly audit   sharp: [ '0.34.5' ],
+220 silly audit   'shebang-command': [ '2.0.0' ],
+220 silly audit   'shebang-regex': [ '3.0.0' ],
+220 silly audit   'source-map-js': [ '1.2.1' ],
+220 silly audit   'styled-jsx': [ '5.1.6' ],
+220 silly audit   tailwindcss: [ '4.3.1' ],
+220 silly audit   tapable: [ '2.3.3' ],
+220 silly audit   tinyglobby: [ '0.2.17' ],
+220 silly audit   fdir: [ '6.5.0' ],
+220 silly audit   'ts-api-utils': [ '2.5.0' ],
+220 silly audit   tslib: [ '2.8.1' ],
+220 silly audit   'type-check': [ '0.4.0' ],
+220 silly audit   typescript: [ '6.0.3' ],
+220 silly audit   'typescript-eslint': [ '8.61.1' ],
+220 silly audit   'undici-types': [ '7.18.2' ],
+220 silly audit   'uri-js': [ '4.4.1' ],
+220 silly audit   which: [ '2.0.2' ],
+220 silly audit   'word-wrap': [ '1.2.5' ],
+220 silly audit   'yocto-queue': [ '0.1.0' ],
+220 silly audit   '@tailwindcss/oxide-wasm32-wasi': [ '4.3.1' ]
+220 silly audit }
+221 verbose reify failed optional dependency C:\Users\utkar\Desktop\iqbal traders\node_modules\lightningcss-win32-arm64-msvc
+222 silly reify mark deleted [
+222 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\lightningcss-win32-arm64-msvc'
+222 silly reify ]
+223 verbose reify failed optional dependency C:\Users\utkar\Desktop\iqbal traders\node_modules\lightningcss-linux-x64-musl
+224 silly reify mark deleted [
+224 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\lightningcss-linux-x64-musl'
+224 silly reify ]
+225 verbose reify failed optional dependency C:\Users\utkar\Desktop\iqbal traders\node_modules\lightningcss-linux-x64-gnu
+226 silly reify mark deleted [
+226 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\lightningcss-linux-x64-gnu'
+226 silly reify ]
+227 verbose reify failed optional dependency C:\Users\utkar\Desktop\iqbal traders\node_modules\lightningcss-linux-arm64-musl
+228 silly reify mark deleted [
+228 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\lightningcss-linux-arm64-musl'
+228 silly reify ]
+229 verbose reify failed optional dependency C:\Users\utkar\Desktop\iqbal traders\node_modules\lightningcss-linux-arm64-gnu
+230 silly reify mark deleted [
+230 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\lightningcss-linux-arm64-gnu'
+230 silly reify ]
+231 verbose reify failed optional dependency C:\Users\utkar\Desktop\iqbal traders\node_modules\lightningcss-linux-arm-gnueabihf
+232 silly reify mark deleted [
+232 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\lightningcss-linux-arm-gnueabihf'
+232 silly reify ]
+233 verbose reify failed optional dependency C:\Users\utkar\Desktop\iqbal traders\node_modules\lightningcss-freebsd-x64
+234 silly reify mark deleted [
+234 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\lightningcss-freebsd-x64'
+234 silly reify ]
+235 verbose reify failed optional dependency C:\Users\utkar\Desktop\iqbal traders\node_modules\lightningcss-darwin-x64
+236 silly reify mark deleted [
+236 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\lightningcss-darwin-x64'
+236 silly reify ]
+237 verbose reify failed optional dependency C:\Users\utkar\Desktop\iqbal traders\node_modules\lightningcss-darwin-arm64
+238 silly reify mark deleted [
+238 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\lightningcss-darwin-arm64'
+238 silly reify ]
+239 verbose reify failed optional dependency C:\Users\utkar\Desktop\iqbal traders\node_modules\lightningcss-android-arm64
+240 silly reify mark deleted [
+240 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\lightningcss-android-arm64'
+240 silly reify ]
+241 verbose reify failed optional dependency C:\Users\utkar\Desktop\iqbal traders\node_modules\@tailwindcss\oxide-win32-arm64-msvc
+242 silly reify mark deleted [
+242 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\@tailwindcss\\oxide-win32-arm64-msvc'
+242 silly reify ]
+243 verbose reify failed optional dependency C:\Users\utkar\Desktop\iqbal traders\node_modules\@tailwindcss\oxide-linux-x64-musl
+244 silly reify mark deleted [
+244 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\@tailwindcss\\oxide-linux-x64-musl'
+244 silly reify ]
+245 verbose reify failed optional dependency C:\Users\utkar\Desktop\iqbal traders\node_modules\@tailwindcss\oxide-linux-x64-gnu
+246 silly reify mark deleted [
+246 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\@tailwindcss\\oxide-linux-x64-gnu'
+246 silly reify ]
+247 verbose reify failed optional dependency C:\Users\utkar\Desktop\iqbal traders\node_modules\@tailwindcss\oxide-linux-arm64-musl
+248 silly reify mark deleted [
+248 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\@tailwindcss\\oxide-linux-arm64-musl'
+248 silly reify ]
+249 verbose reify failed optional dependency C:\Users\utkar\Desktop\iqbal traders\node_modules\@tailwindcss\oxide-linux-arm64-gnu
+250 silly reify mark deleted [
+250 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\@tailwindcss\\oxide-linux-arm64-gnu'
+250 silly reify ]
+251 verbose reify failed optional dependency C:\Users\utkar\Desktop\iqbal traders\node_modules\@tailwindcss\oxide-linux-arm-gnueabihf
+252 silly reify mark deleted [
+252 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\@tailwindcss\\oxide-linux-arm-gnueabihf'
+252 silly reify ]
+253 verbose reify failed optional dependency C:\Users\utkar\Desktop\iqbal traders\node_modules\@tailwindcss\oxide-freebsd-x64
+254 silly reify mark deleted [
+254 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\@tailwindcss\\oxide-freebsd-x64'
+254 silly reify ]
+255 verbose reify failed optional dependency C:\Users\utkar\Desktop\iqbal traders\node_modules\@tailwindcss\oxide-darwin-x64
+256 silly reify mark deleted [
+256 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\@tailwindcss\\oxide-darwin-x64'
+256 silly reify ]
+257 verbose reify failed optional dependency C:\Users\utkar\Desktop\iqbal traders\node_modules\@tailwindcss\oxide-darwin-arm64
+258 silly reify mark deleted [
+258 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\@tailwindcss\\oxide-darwin-arm64'
+258 silly reify ]
+259 verbose reify failed optional dependency C:\Users\utkar\Desktop\iqbal traders\node_modules\@tailwindcss\oxide-android-arm64
+260 silly reify mark deleted [
+260 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\@tailwindcss\\oxide-android-arm64'
+260 silly reify ]
+261 verbose reify failed optional dependency C:\Users\utkar\Desktop\iqbal traders\node_modules\@next\swc-win32-arm64-msvc
+262 silly reify mark deleted [
+262 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\@next\\swc-win32-arm64-msvc'
+262 silly reify ]
+263 verbose reify failed optional dependency C:\Users\utkar\Desktop\iqbal traders\node_modules\@next\swc-linux-x64-musl
+264 silly reify mark deleted [
+264 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\@next\\swc-linux-x64-musl'
+264 silly reify ]
+265 verbose reify failed optional dependency C:\Users\utkar\Desktop\iqbal traders\node_modules\@next\swc-linux-x64-gnu
+266 silly reify mark deleted [
+266 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\@next\\swc-linux-x64-gnu'
+266 silly reify ]
+267 verbose reify failed optional dependency C:\Users\utkar\Desktop\iqbal traders\node_modules\@next\swc-linux-arm64-musl
+268 silly reify mark deleted [
+268 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\@next\\swc-linux-arm64-musl'
+268 silly reify ]
+269 verbose reify failed optional dependency C:\Users\utkar\Desktop\iqbal traders\node_modules\@next\swc-linux-arm64-gnu
+270 silly reify mark deleted [
+270 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\@next\\swc-linux-arm64-gnu'
+270 silly reify ]
+271 verbose reify failed optional dependency C:\Users\utkar\Desktop\iqbal traders\node_modules\@next\swc-darwin-x64
+272 silly reify mark deleted [
+272 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\@next\\swc-darwin-x64'
+272 silly reify ]
+273 verbose reify failed optional dependency C:\Users\utkar\Desktop\iqbal traders\node_modules\@next\swc-darwin-arm64
+274 silly reify mark deleted [
+274 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\@next\\swc-darwin-arm64'
+274 silly reify ]
+275 verbose reify failed optional dependency C:\Users\utkar\Desktop\iqbal traders\node_modules\@img\sharp-win32-ia32
+276 silly reify mark deleted [
+276 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\@img\\sharp-win32-ia32'
+276 silly reify ]
+277 verbose reify failed optional dependency C:\Users\utkar\Desktop\iqbal traders\node_modules\@img\sharp-win32-arm64
+278 silly reify mark deleted [
+278 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\@img\\sharp-win32-arm64'
+278 silly reify ]
+279 verbose reify failed optional dependency C:\Users\utkar\Desktop\iqbal traders\node_modules\@img\sharp-wasm32
+280 silly reify mark deleted [
+280 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\@img\\sharp-wasm32'
+280 silly reify ]
+281 verbose reify failed optional dependency C:\Users\utkar\Desktop\iqbal traders\node_modules\@img\sharp-linuxmusl-x64
+282 silly reify mark deleted [
+282 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\@img\\sharp-linuxmusl-x64'
+282 silly reify ]
+283 verbose reify failed optional dependency C:\Users\utkar\Desktop\iqbal traders\node_modules\@img\sharp-linuxmusl-arm64
+284 silly reify mark deleted [
+284 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\@img\\sharp-linuxmusl-arm64'
+284 silly reify ]
+285 verbose reify failed optional dependency C:\Users\utkar\Desktop\iqbal traders\node_modules\@img\sharp-linux-x64
+286 silly reify mark deleted [
+286 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\@img\\sharp-linux-x64'
+286 silly reify ]
+287 verbose reify failed optional dependency C:\Users\utkar\Desktop\iqbal traders\node_modules\@img\sharp-linux-s390x
+288 silly reify mark deleted [
+288 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\@img\\sharp-linux-s390x'
+288 silly reify ]
+289 verbose reify failed optional dependency C:\Users\utkar\Desktop\iqbal traders\node_modules\@img\sharp-linux-riscv64
+290 silly reify mark deleted [
+290 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\@img\\sharp-linux-riscv64'
+290 silly reify ]
+291 verbose reify failed optional dependency C:\Users\utkar\Desktop\iqbal traders\node_modules\@img\sharp-linux-ppc64
+292 silly reify mark deleted [
+292 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\@img\\sharp-linux-ppc64'
+292 silly reify ]
+293 verbose reify failed optional dependency C:\Users\utkar\Desktop\iqbal traders\node_modules\@img\sharp-linux-arm64
+294 silly reify mark deleted [
+294 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\@img\\sharp-linux-arm64'
+294 silly reify ]
+295 verbose reify failed optional dependency C:\Users\utkar\Desktop\iqbal traders\node_modules\@img\sharp-linux-arm
+296 silly reify mark deleted [
+296 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\@img\\sharp-linux-arm'
+296 silly reify ]
+297 verbose reify failed optional dependency C:\Users\utkar\Desktop\iqbal traders\node_modules\@img\sharp-libvips-linuxmusl-x64
+298 silly reify mark deleted [
+298 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\@img\\sharp-libvips-linuxmusl-x64'
+298 silly reify ]
+299 verbose reify failed optional dependency C:\Users\utkar\Desktop\iqbal traders\node_modules\@img\sharp-libvips-linuxmusl-arm64
+300 silly reify mark deleted [
+300 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\@img\\sharp-libvips-linuxmusl-arm64'
+300 silly reify ]
+301 verbose reify failed optional dependency C:\Users\utkar\Desktop\iqbal traders\node_modules\@img\sharp-libvips-linux-x64
+302 silly reify mark deleted [
+302 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\@img\\sharp-libvips-linux-x64'
+302 silly reify ]
+303 verbose reify failed optional dependency C:\Users\utkar\Desktop\iqbal traders\node_modules\@img\sharp-libvips-linux-s390x
+304 silly reify mark deleted [
+304 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\@img\\sharp-libvips-linux-s390x'
+304 silly reify ]
+305 verbose reify failed optional dependency C:\Users\utkar\Desktop\iqbal traders\node_modules\@img\sharp-libvips-linux-riscv64
+306 silly reify mark deleted [
+306 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\@img\\sharp-libvips-linux-riscv64'
+306 silly reify ]
+307 verbose reify failed optional dependency C:\Users\utkar\Desktop\iqbal traders\node_modules\@img\sharp-libvips-linux-ppc64
+308 silly reify mark deleted [
+308 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\@img\\sharp-libvips-linux-ppc64'
+308 silly reify ]
+309 verbose reify failed optional dependency C:\Users\utkar\Desktop\iqbal traders\node_modules\@img\sharp-libvips-linux-arm64
+310 silly reify mark deleted [
+310 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\@img\\sharp-libvips-linux-arm64'
+310 silly reify ]
+311 verbose reify failed optional dependency C:\Users\utkar\Desktop\iqbal traders\node_modules\@img\sharp-libvips-linux-arm
+312 silly reify mark deleted [
+312 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\@img\\sharp-libvips-linux-arm'
+312 silly reify ]
+313 verbose reify failed optional dependency C:\Users\utkar\Desktop\iqbal traders\node_modules\@img\sharp-libvips-darwin-x64
+314 silly reify mark deleted [
+314 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\@img\\sharp-libvips-darwin-x64'
+314 silly reify ]
+315 verbose reify failed optional dependency C:\Users\utkar\Desktop\iqbal traders\node_modules\@img\sharp-libvips-darwin-arm64
+316 silly reify mark deleted [
+316 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\@img\\sharp-libvips-darwin-arm64'
+316 silly reify ]
+317 verbose reify failed optional dependency C:\Users\utkar\Desktop\iqbal traders\node_modules\@img\sharp-darwin-x64
+318 silly reify mark deleted [
+318 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\@img\\sharp-darwin-x64'
+318 silly reify ]
+319 verbose reify failed optional dependency C:\Users\utkar\Desktop\iqbal traders\node_modules\@img\sharp-darwin-arm64
+320 silly reify mark deleted [
+320 silly reify   'C:\\Users\\utkar\\Desktop\\iqbal traders\\node_modules\\@img\\sharp-darwin-arm64'
+320 silly reify ]
+321 http fetch POST 200 https://registry.npmjs.org/-/npm/v1/security/advisories/bulk 1112ms
+322 silly audit report {
+322 silly audit report   postcss: [
+322 silly audit report     {
+322 silly audit report       id: 1117015,
+322 silly audit report       url: 'https://github.com/advisories/GHSA-qx2v-qp2m-jg93',
+322 silly audit report       title: 'PostCSS has XSS via Unescaped </style> in its CSS Stringify Output',
+322 silly audit report       severity: 'moderate',
+322 silly audit report       vulnerable_versions: '<8.5.10',
+322 silly audit report       cwe: [Array],
+322 silly audit report       cvss: [Object]
+322 silly audit report     }
+322 silly audit report   ]
+322 silly audit report }
+323 silly packumentCache corgi:https://registry.npmjs.org/postcss cache-miss
+324 http cache https://registry.npmjs.org/postcss 906ms (cache hit)
+325 silly packumentCache corgi:https://registry.npmjs.org/postcss set size:344717 disposed:false
+326 silly packumentCache corgi:https://registry.npmjs.org/next cache-miss
+327 http cache https://registry.npmjs.org/next 102ms (cache hit)
+328 silly packumentCache corgi:https://registry.npmjs.org/next set size:25307833 disposed:false
+329 silly ADD
+330 silly ADD
+331 silly ADD
+332 silly ADD
+333 silly ADD
+334 silly ADD
+335 silly ADD
+336 silly ADD
+337 silly ADD
+338 silly ADD
+339 silly ADD
+340 silly ADD
+341 silly ADD
+342 silly ADD
+343 silly ADD
+344 silly ADD
+345 silly ADD
+346 silly ADD
+347 silly ADD
+348 silly ADD
+349 silly ADD
+350 silly ADD
+351 silly ADD
+352 silly ADD
+353 silly ADD
+354 silly ADD
+355 silly ADD
+356 silly ADD
+357 silly ADD
+358 silly ADD
+359 silly ADD
+360 silly ADD
+361 silly ADD
+362 silly ADD
+363 silly ADD
+364 silly ADD
+365 silly ADD
+366 silly ADD
+367 silly ADD
+368 silly ADD
+369 silly ADD
+370 silly ADD
+371 silly ADD
+372 silly ADD
+373 silly ADD
+374 silly ADD
+375 silly ADD
+376 silly ADD
+377 silly ADD
+378 silly ADD
+379 silly ADD
+380 silly REMOVE node_modules/zod-validation-error
+381 silly REMOVE node_modules/zod
+382 silly REMOVE node_modules/yallist
+383 silly REMOVE node_modules/which-typed-array
+384 silly REMOVE node_modules/which-collection
+385 silly REMOVE node_modules/which-builtin-type
+386 silly REMOVE node_modules/which-boxed-primitive
+387 silly REMOVE node_modules/update-browserslist-db
+388 silly REMOVE node_modules/unrs-resolver
+389 silly REMOVE node_modules/unbox-primitive
+390 silly REMOVE node_modules/typed-array-length
+391 silly REMOVE node_modules/typed-array-byte-offset
+392 silly REMOVE node_modules/typed-array-byte-length
+393 silly REMOVE node_modules/typed-array-buffer
+394 silly REMOVE node_modules/tsconfig-paths
+395 silly REMOVE node_modules/tsconfig-paths/node_modules/json5
+396 silly REMOVE node_modules/to-regex-range
+397 silly REMOVE node_modules/supports-preserve-symlinks-flag
+398 silly REMOVE node_modules/strip-bom
+399 silly REMOVE node_modules/string.prototype.trimstart
+400 silly REMOVE node_modules/string.prototype.trimend
+401 silly REMOVE node_modules/string.prototype.trim
+402 silly REMOVE node_modules/string.prototype.repeat
+403 silly REMOVE node_modules/string.prototype.matchall
+404 silly REMOVE node_modules/string.prototype.includes
+405 silly REMOVE node_modules/stop-iteration-iterator
+406 silly REMOVE node_modules/stable-hash
+407 silly REMOVE node_modules/side-channel-weakmap
+408 silly REMOVE node_modules/side-channel-map
+409 silly REMOVE node_modules/side-channel-list
+410 silly REMOVE node_modules/side-channel
+411 silly REMOVE node_modules/set-proto
+412 silly REMOVE node_modules/set-function-name
+413 silly REMOVE node_modules/set-function-length
+414 silly REMOVE node_modules/semver
+415 silly REMOVE node_modules/safe-regex-test
+416 silly REMOVE node_modules/safe-push-apply
+417 silly REMOVE node_modules/safe-array-concat
+418 silly REMOVE node_modules/run-parallel
+419 silly REMOVE node_modules/reusify
+420 silly REMOVE node_modules/resolve-pkg-maps
+421 silly REMOVE node_modules/resolve
+422 silly REMOVE node_modules/regexp.prototype.flags
+423 silly REMOVE node_modules/reflect.getprototypeof
+424 silly REMOVE node_modules/react-is
+425 silly REMOVE node_modules/queue-microtask
+426 silly REMOVE node_modules/prop-types
+427 silly REMOVE node_modules/possible-typed-array-names
+428 silly REMOVE node_modules/picomatch
+429 silly REMOVE node_modules/path-parse
+430 silly REMOVE node_modules/own-keys
+431 silly REMOVE node_modules/object.values
+432 silly REMOVE node_modules/object.groupby
+433 silly REMOVE node_modules/object.fromentries
+434 silly REMOVE node_modules/object.entries
+435 silly REMOVE node_modules/object.assign
+436 silly REMOVE node_modules/object-keys
+437 silly REMOVE node_modules/object-inspect
+438 silly REMOVE node_modules/object-assign
+439 silly REMOVE node_modules/node-releases
+440 silly REMOVE node_modules/node-exports-info
+441 silly REMOVE node_modules/napi-postinstall
+442 silly REMOVE node_modules/minimist
+443 silly REMOVE node_modules/micromatch
+444 silly REMOVE node_modules/merge2
+445 silly REMOVE node_modules/math-intrinsics
+446 silly REMOVE node_modules/lru-cache
+447 silly REMOVE node_modules/loose-envify
+448 silly REMOVE node_modules/language-tags
+449 silly REMOVE node_modules/language-subtag-registry
+450 silly REMOVE node_modules/jsx-ast-utils
+451 silly REMOVE node_modules/json5
+452 silly REMOVE node_modules/jsesc
+453 silly REMOVE node_modules/js-tokens
+454 silly REMOVE node_modules/iterator.prototype
+455 silly REMOVE node_modules/isarray
+456 silly REMOVE node_modules/is-weakset
+457 silly REMOVE node_modules/is-weakref
+458 silly REMOVE node_modules/is-weakmap
+459 silly REMOVE node_modules/is-typed-array
+460 silly REMOVE node_modules/is-symbol
+461 silly REMOVE node_modules/is-string
+462 silly REMOVE node_modules/is-shared-array-buffer
+463 silly REMOVE node_modules/is-set
+464 silly REMOVE node_modules/is-regex
+465 silly REMOVE node_modules/is-number-object
+466 silly REMOVE node_modules/is-number
+467 silly REMOVE node_modules/is-negative-zero
+468 silly REMOVE node_modules/is-map
+469 silly REMOVE node_modules/is-generator-function
+470 silly REMOVE node_modules/is-finalizationregistry
+471 silly REMOVE node_modules/is-document.all
+472 silly REMOVE node_modules/is-date-object
+473 silly REMOVE node_modules/is-data-view
+474 silly REMOVE node_modules/is-core-module
+475 silly REMOVE node_modules/is-callable
+476 silly REMOVE node_modules/is-bun-module
+477 silly REMOVE node_modules/is-bun-module/node_modules/semver
+478 silly REMOVE node_modules/is-boolean-object
+479 silly REMOVE node_modules/is-bigint
+480 silly REMOVE node_modules/is-async-function
+481 silly REMOVE node_modules/is-array-buffer
+482 silly REMOVE node_modules/internal-slot
+483 silly REMOVE node_modules/hermes-parser
+484 silly REMOVE node_modules/hermes-estree
+485 silly REMOVE node_modules/hasown
+486 silly REMOVE node_modules/has-tostringtag
+487 silly REMOVE node_modules/has-symbols
+488 silly REMOVE node_modules/has-proto
+489 silly REMOVE node_modules/has-property-descriptors
+490 silly REMOVE node_modules/has-bigints
+491 silly REMOVE node_modules/gopd
+492 silly REMOVE node_modules/globalthis
+493 silly REMOVE node_modules/globals
+494 silly REMOVE node_modules/get-tsconfig
+495 silly REMOVE node_modules/get-symbol-description
+496 silly REMOVE node_modules/get-proto
+497 silly REMOVE node_modules/get-intrinsic
+498 silly REMOVE node_modules/gensync
+499 silly REMOVE node_modules/generator-function
+500 silly REMOVE node_modules/functions-have-names
+501 silly REMOVE node_modules/function.prototype.name
+502 silly REMOVE node_modules/function-bind
+503 silly REMOVE node_modules/for-each
+504 silly REMOVE node_modules/fill-range
+505 silly REMOVE node_modules/fastq
+506 silly REMOVE node_modules/fast-glob
+507 silly REMOVE node_modules/fast-glob/node_modules/glob-parent
+508 silly REMOVE node_modules/eslint-plugin-react-hooks
+509 silly REMOVE node_modules/eslint-module-utils
+510 silly REMOVE node_modules/eslint-module-utils/node_modules/debug
+511 silly REMOVE node_modules/eslint-import-resolver-node
+512 silly REMOVE node_modules/eslint-import-resolver-node/node_modules/debug
+513 silly REMOVE node_modules/eslint-config-next
+514 silly REMOVE node_modules/eslint-config-next/node_modules/minimatch
+515 silly REMOVE node_modules/eslint-config-next/node_modules/eslint-plugin-react
+516 silly REMOVE node_modules/eslint-config-next/node_modules/eslint-plugin-jsx-a11y
+517 silly REMOVE node_modules/eslint-config-next/node_modules/eslint-plugin-import
+518 silly REMOVE node_modules/eslint-config-next/node_modules/eslint-plugin-import/node_modules/debug
+519 silly REMOVE node_modules/eslint-config-next/node_modules/eslint-import-resolver-typescript
+520 silly REMOVE node_modules/eslint-config-next/node_modules/brace-expansion
+521 silly REMOVE node_modules/eslint-config-next/node_modules/balanced-match
+522 silly REMOVE node_modules/escalade
+523 silly REMOVE node_modules/es-to-primitive
+524 silly REMOVE node_modules/es-shim-unscopables
+525 silly REMOVE node_modules/es-set-tostringtag
+526 silly REMOVE node_modules/es-object-atoms
+527 silly REMOVE node_modules/es-iterator-helpers
+528 silly REMOVE node_modules/es-errors
+529 silly REMOVE node_modules/es-define-property
+530 silly REMOVE node_modules/es-abstract-get
+531 silly REMOVE node_modules/es-abstract
+532 silly REMOVE node_modules/emoji-regex
+533 silly REMOVE node_modules/electron-to-chromium
+534 silly REMOVE node_modules/dunder-proto
+535 silly REMOVE node_modules/doctrine
+536 silly REMOVE node_modules/define-properties
+537 silly REMOVE node_modules/define-data-property
+538 silly REMOVE node_modules/data-view-byte-offset
+539 silly REMOVE node_modules/data-view-byte-length
+540 silly REMOVE node_modules/data-view-buffer
+541 silly REMOVE node_modules/damerau-levenshtein
+542 silly REMOVE node_modules/convert-source-map
+543 silly REMOVE node_modules/concat-map
+544 silly REMOVE node_modules/call-bound
+545 silly REMOVE node_modules/call-bind-apply-helpers
+546 silly REMOVE node_modules/call-bind
+547 silly REMOVE node_modules/browserslist
+548 silly REMOVE node_modules/braces
+549 silly REMOVE node_modules/axobject-query
+550 silly REMOVE node_modules/axe-core
+551 silly REMOVE node_modules/available-typed-arrays
+552 silly REMOVE node_modules/async-function
+553 silly REMOVE node_modules/ast-types-flow
+554 silly REMOVE node_modules/arraybuffer.prototype.slice
+555 silly REMOVE node_modules/array.prototype.tosorted
+556 silly REMOVE node_modules/array.prototype.flatmap
+557 silly REMOVE node_modules/array.prototype.flat
+558 silly REMOVE node_modules/array.prototype.findlastindex
+559 silly REMOVE node_modules/array.prototype.findlast
+560 silly REMOVE node_modules/array-includes
+561 silly REMOVE node_modules/array-buffer-byte-length
+562 silly REMOVE node_modules/aria-query
+563 silly REMOVE node_modules/@unrs/resolver-binding-win32-x64-msvc
+564 silly REMOVE node_modules/@types/json5
+565 silly REMOVE node_modules/@rtsao/scc
+566 silly REMOVE node_modules/@nolyfill/is-core-module
+567 silly REMOVE node_modules/@nodelib/fs.walk
+568 silly REMOVE node_modules/@nodelib/fs.stat
+569 silly REMOVE node_modules/@nodelib/fs.scandir
+570 silly REMOVE node_modules/@next/eslint-plugin-next
+571 silly REMOVE node_modules/@babel/types
+572 silly REMOVE node_modules/@babel/traverse
+573 silly REMOVE node_modules/@babel/template
+574 silly REMOVE node_modules/@babel/parser
+575 silly REMOVE node_modules/@babel/helpers
+576 silly REMOVE node_modules/@babel/helper-validator-option
+577 silly REMOVE node_modules/@babel/helper-validator-identifier
+578 silly REMOVE node_modules/@babel/helper-string-parser
+579 silly REMOVE node_modules/@babel/helper-module-transforms
+580 silly REMOVE node_modules/@babel/helper-module-imports
+581 silly REMOVE node_modules/@babel/helper-globals
+582 silly REMOVE node_modules/@babel/helper-compilation-targets
+583 silly REMOVE node_modules/@babel/generator
+584 silly REMOVE node_modules/@babel/core
+585 silly REMOVE node_modules/@babel/compat-data
+586 silly REMOVE node_modules/@babel/code-frame
+587 verbose cwd C:\Users\utkar\Desktop\iqbal traders
+588 verbose os Windows_NT 10.0.26200
+589 verbose node v22.18.0
+590 verbose npm  v10.9.3
+591 verbose exit 0
+592 info ok
